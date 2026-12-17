@@ -1,37 +1,87 @@
+<p align="center">
+  <img src="img/rutas.jpg" width="240" alt="Rutas de AutoTrackCreator en el mapa">
+  <img src="img/senderos.jpg" width="240" alt="Perfil y dificultad de los senderos">
+  <img src="img/preferencias.jpg" width="240" alt="Preferencias de subida y bajada">
+</p>
+
 # AutoTrackCreator
 
-App para Android que crea rutas de MTB. Le dices cuántos kilómetros y cuánto desnivel quieres, y te propone 10 rutas por caminos reales de OpenStreetMap.
+**Rutas de MTB a tu medida, sobre caminos reales.**
 
-## Descargar
+Dile a la app cuántos kilómetros y cuánto desnivel quieres, por dónde prefieres subir y por dónde bajar. En segundos te propone **10 rutas distintas** por caminos de OpenStreetMap, con su perfil, sus puertos y la dificultad de cada sendero.
 
-**[Descargar la última versión (APK)](https://github.com/Bocas84/AutoTrackCreator-app/releases/latest/download/AutoTrackCreator.apk)**
+<p align="center">
+  <a href="https://github.com/Bocas84/AutoTrackCreator-app/releases/latest/download/AutoTrackCreator.apk"><b>⬇️ Descargar AutoTrackCreator para Android</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Bocas84/AutoTrackCreator-app/releases/latest/download/AutoTrackCreator.pdf">📄 Presentación en PDF</a>
+</p>
 
-Este enlace siempre lleva a la última versión. Las anteriores están en [Versiones](https://github.com/Bocas84/AutoTrackCreator-app/releases).
+Gratis · Android 8 o posterior · 48 provincias de España · Rutas calculadas en el móvil, sin conexión
 
-Necesita Android 8 o posterior.
+---
+
+## Por qué es distinta
+
+La mayoría de los planificadores buscan el camino más corto entre dos puntos. AutoTrackCreator **diseña la ruta entera**. Además, trata **la subida y la bajada por separado**, como lo piensa un ciclista de montaña. Por ejemplo, puedes pedirle *«subir por asfalto y pista fácil, y bajar por sendero hasta S2»*.
+
+## Características
+
+### 🧭 Crear rutas
+- **Circular** desde tu salida, o **de A a B** con puntos intermedios.
+- **Distancia y desnivel** a elegir, con la **tolerancia** que quieras (±15 % por defecto).
+- **Preferencias por tipo de vía** (asfalto, pista y sendero), por separado para la subida y para la bajada. Cada tipo puede ser ★ preferente, ✓ permitido o ✕ prohibido.
+- **Dificultad máxima de bajada** en la escala MTB, de S0 a S5.
+- **Solo pista fácil al subir**, **senderos sin datos** y **vados**: cada uno se activa o desactiva con un interruptor.
+- **Tramos marcados**: eliges una subida o una bajada concreta y todas las rutas pasan por ella, en el sentido que digas.
+- **10 rutas diferentes** de una vez, repartidas por la zona y no copias unas de otras.
+
+### 🗺️ Ver y comparar
+- Las rutas se dibujan en el mapa con **flechas de sentido**, el **trazo según el tipo de vía** (continuo para asfalto, discontinuo para pista, punteado para sendero) y los **puertos en azul**.
+- La **tarjeta de cada ruta** muestra los km, el desnivel, el % de sendero y la dificultad máxima de sus senderos.
+- **Comparar rutas**: las 10 en una lista con su perfil, que puedes ordenar por km, desnivel, sendero o tiempo.
+
+### 📈 Perfil y puertos
+- **Gráfica de altitud** por la que deslizas el dedo: el punto se mueve por el mapa y te dice el km, la altitud, la pendiente y la dificultad del sendero.
+- **Puertos detectados automáticamente**, al estilo de los ciclocomputadores: desnivel, distancia, pendiente media y máxima, y **tramos de 250 m coloreados** por pendiente.
+- **Dificultad de los senderos**: el reparto por nivel (S0–S5), la lista de cada sendero con lo que mide y si sube o baja, y una franja de colores bajo el perfil.
+
+### ⏱️ Más información de cada ruta
+- **Tiempo estimado** según el tipo de vía y la subida, con **tu ritmo** ajustable.
+- **Hora de llegada y puesta de sol**: te avisa si vas a acabar de noche.
+- **Fuentes de agua potable** cerca de la ruta.
+- **Reparto por tipo de vía**: asfalto, pista y sendero, en km y en %.
+
+### ✏️ Ajustar la ruta
+- **Retocar**: haz que la ruta pase por un punto, o quita un trozo que no te guste. Puedes deshacer los cambios.
+- **Invertir el sentido** buscando rodeos donde haga falta para no ir contra dirección.
+
+### ⭐ Lo tuyo
+- **Valora caminos**: ponles tu propia dificultad, márcalos como **favoritos** (la app los buscará) o como **no pasar** (los evitará). Tus valoraciones mandan sobre los datos del mapa.
+- **Mis rutas**: guarda las que te gusten, aunque cambies de provincia.
+- **GPX**: exporta para tu GPS (Garmin, Hammerhead Karoo, Wahoo…) o compártelo con otras apps, e **importa** rutas de otras apps.
+- **Pasar por esta bajada**: convierte un GPX importado (por ejemplo, de Trailforks) en un tramo marcado para tus rutas.
+- **Senderos propios**: si a un GPX le falta un trozo que no está en el mapa, la app lo añade, solo en tu móvil.
+- **Copia de seguridad** de tus rutas, valoraciones y senderos en un archivo, para cambiar de móvil sin perder nada.
+
+### 🌍 Mapas y datos
+- **Provincias descargables**: las 48 de la península y Baleares. Cada una ocupa entre 11 y 67 MB.
+- **Rutas sin conexión**: el cálculo se hace en el móvil. Solo necesitas internet para el mapa de fondo y para descargar provincias.
+- **Tres mapas de fondo** (OpenStreetMap, OpenTopoMap y CyclOSM), **sombreado de relieve** y **resaltado de la dificultad MTB** de los senderos sobre el mapa.
+- **Búsqueda de lugares** y **«Avisar de un error del mapa»** para corregir OpenStreetMap.
 
 ## Instalar
 
-1. Abre el archivo APK que has descargado.
-2. Si Android pide permiso para «instalar apps desconocidas», acéptalo.
-3. Para actualizar la app, instala la versión nueva encima: no pierdes tus rutas.
+1. [Descarga el APK](https://github.com/Bocas84/AutoTrackCreator-app/releases/latest/download/AutoTrackCreator.apk) desde el móvil.
+2. Ábrelo. Si Android pide permiso para «instalar apps desconocidas», acéptalo.
+3. Abre la app, pulsa **Regiones** y descarga tu provincia.
 
-## Primera vez
+Para actualizar, instala la versión nueva encima: no pierdes tus rutas. Todas las versiones están en [Versiones](https://github.com/Bocas84/AutoTrackCreator-app/releases).
 
-Al abrir la app, pulsa **Regiones** y descarga tu provincia. Están todas las de la península y Baleares.
+## Importante
 
-## Crear una ruta
+Las rutas salen de datos abiertos, que pueden tener errores. Muchos senderos no tienen la dificultad registrada: la app lo indica con **«?»** y, cuando la dificultad solo está estimada, con **«S2?»**. Revisa siempre por dónde vas, respeta las prohibiciones de paso y monta con cabeza.
 
-1. Elige la salida: **Mi ubicación**, o mantén pulsado el mapa.
-2. Elige **Circular** o **A → B**.
-3. Ajusta los kilómetros y el desnivel, y por dónde quieres subir y bajar.
-4. Pulsa **Crear 10 rutas**.
-
-Con las flechas ‹ › pasas de una ruta a otra. Toca la ruta para ver el perfil, los puertos y la dificultad de los senderos. Con el botón 🔖 la guardas o sacas el GPX.
-
-⚠️ Muchos senderos no tienen la dificultad registrada en el mapa. Mira siempre por dónde vas: la app no sustituye a tu criterio.
-
-## Datos y mapas
+## Datos y atribución
 
 - Caminos: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), con licencia ODbL. Los paquetes de cada provincia están en [autotrackcreator-regiones](https://github.com/Bocas84/autotrackcreator-regiones).
 - Altitudes: Copernicus DEM GLO-30. © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado bajo COPERNICUS por la Unión Europea y la ESA.
@@ -42,4 +92,4 @@ Con las flechas ‹ › pasas de una ruta a otra. Toca la ruta para ver el perfi
 
 © 2026 Bocas84. Todos los derechos reservados.
 
-La app se puede descargar y usar gratis. Lee las condiciones en [LICENCIA.md](LICENCIA.md). El código de la app no es público.
+La app se puede descargar y usar gratis. Condiciones en [LICENCIA.md](LICENCIA.md). El código de la app no es público.

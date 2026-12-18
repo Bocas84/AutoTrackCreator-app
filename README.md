@@ -69,6 +69,7 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 ### 🌍 Mapas y datos
 - **Provincias descargables**: las 48 de la península y Baleares. Cada una ocupa entre 11 y 67 MB.
 - **Rutas sin conexión**: el cálculo se hace en el móvil. Solo necesitas internet para el mapa de fondo y para descargar provincias.
+- **Avisos de versión nueva**: al abrir la app te avisa si hay otra versión, con sus novedades, y la instala con un toque (Android pide confirmarlo). También en Ajustes › Buscar versión nueva.
 - **Vertical u horizontal**: en horizontal (móvil o tablet) el mapa queda a la izquierda y Crear ruta o el perfil a la derecha.
 - **Cuatro mapas de fondo** (OpenStreetMap, OpenTopoMap, CyclOSM y **satélite** con las fotos aéreas del PNOA, solo en España), **sombreado de relieve** y **resaltado de la dificultad MTB** de los senderos sobre el mapa.
 - **Búsqueda de lugares** y **«Avisar de un error del mapa»** para corregir OpenStreetMap.

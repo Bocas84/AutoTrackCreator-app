@@ -69,7 +69,8 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 ### 🌍 Mapas y datos
 - **Provincias descargables**: las 48 de la península y Baleares. Cada una ocupa entre 11 y 67 MB.
 - **Rutas sin conexión**: el cálculo se hace en el móvil. Solo necesitas internet para el mapa de fondo y para descargar provincias.
-- **Tres mapas de fondo** (OpenStreetMap, OpenTopoMap y CyclOSM), **sombreado de relieve** y **resaltado de la dificultad MTB** de los senderos sobre el mapa.
+- **Vertical u horizontal**: en horizontal (móvil o tablet) el mapa queda a la izquierda y Crear ruta o el perfil a la derecha.
+- **Cuatro mapas de fondo** (OpenStreetMap, OpenTopoMap, CyclOSM y **satélite** con las fotos aéreas del PNOA, solo en España), **sombreado de relieve** y **resaltado de la dificultad MTB** de los senderos sobre el mapa.
 - **Búsqueda de lugares** y **«Avisar de un error del mapa»** para corregir OpenStreetMap.
 
 ## Instalar
@@ -88,7 +89,7 @@ Las rutas salen de datos abiertos, que pueden tener errores. Muchos senderos no 
 
 - Caminos: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), con licencia ODbL. Los paquetes de cada provincia están en [autotrackcreator-regiones](https://github.com/Bocas84/autotrackcreator-regiones).
 - Altitudes: Copernicus DEM GLO-30. © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado bajo COPERNICUS por la Unión Europea y la ESA.
-- Mapas de fondo: OpenStreetMap, OpenTopoMap (CC-BY-SA) y CyclOSM. Relieve: Mapzen Terrain Tiles.
+- Mapas de fondo: OpenStreetMap, OpenTopoMap (CC-BY-SA), CyclOSM y satélite PNOA y Sentinel-2 (CC BY 4.0 scne.es, Instituto Geográfico Nacional). Relieve: Mapzen Terrain Tiles.
 - Búsqueda: Nominatim, © colaboradores de OpenStreetMap.
 
 ## Copyright

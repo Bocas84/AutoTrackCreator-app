@@ -27,4 +27,4 @@ Esta licencia no cubre los componentes ni los datos de terceros que usa la app, 
 - OkHttp, Kotlin, kotlinx.coroutines y las bibliotecas AndroidX (Compose, Room, Lifecycle, Activity): licencia Apache 2.0.
 - Datos de OpenStreetMap: © colaboradores de OpenStreetMap, licencia ODbL 1.0 (https://www.openstreetmap.org/copyright).
 - Copernicus DEM GLO-30: © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado bajo COPERNICUS por la Unión Europea y la ESA.
-- OpenTopoMap: CC-BY-SA. CyclOSM: OpenStreetMap France. Relieve: Mapzen Terrain Tiles.
+- OpenTopoMap: CC-BY-SA. CyclOSM: OpenStreetMap France. Satélite: PNOA y Sentinel-2, CC BY 4.0 scne.es (Instituto Geográfico Nacional). Relieve: Mapzen Terrain Tiles.

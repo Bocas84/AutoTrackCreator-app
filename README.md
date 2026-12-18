@@ -34,7 +34,7 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 - **Solo pista fácil al subir**, **senderos sin datos** y **vados**: cada uno se activa o desactiva con un interruptor.
 - **Tramos marcados**: eliges una subida o una bajada concreta y todas las rutas pasan por ella, en el sentido que digas.
 - **Marcar es rápido**: toca una vía y se marca el trozo entre cruces, o mantén pulsado el inicio y el final, o traza el tramo con el dedo. Luego eliges subida, bajada o **evitar**.
-- **Zonas**: rodea una zona con el dedo para que las rutas **la eviten** o para que **no salgan de ella**.
+- **Zonas**: rodea una zona con el dedo para que las rutas **la eviten** o para que **no salgan de ella**. Si sales desde fuera, la ruta va hasta la zona, da allí las vueltas que hagan falta para los km y el desnivel, y vuelve a la salida (o acaba en la llegada que elijas). Si la zona no da las dos cosas a la vez, propone rutas que cumplen los km y otras que cumplen el desnivel.
 - **Mis sitios**: guarda casa, trabajo o tu aparcamiento de siempre y úsalos como salida o llegada.
 - **10 rutas diferentes** de una vez, repartidas por la zona y no copias unas de otras.
 

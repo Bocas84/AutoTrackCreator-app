@@ -33,6 +33,9 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 - **Dificultad máxima de bajada** en la escala MTB, de S0 a S5.
 - **Solo pista fácil al subir**, **senderos sin datos** y **vados**: cada uno se activa o desactiva con un interruptor.
 - **Tramos marcados**: eliges una subida o una bajada concreta y todas las rutas pasan por ella, en el sentido que digas.
+- **Marcar es rápido**: toca una vía y se marca el trozo entre cruces, o mantén pulsado el inicio y el final, o traza el tramo con el dedo. Luego eliges subida, bajada o **evitar**.
+- **Zonas**: rodea una zona con el dedo para que las rutas **la eviten** o para que **no salgan de ella**.
+- **Mis sitios**: guarda casa, trabajo o tu aparcamiento de siempre y úsalos como salida o llegada.
 - **10 rutas diferentes** de una vez, repartidas por la zona y no copias unas de otras.
 
 ### 🗺️ Ver y comparar

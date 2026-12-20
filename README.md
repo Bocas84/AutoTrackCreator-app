@@ -27,7 +27,7 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 ## Características
 
 ### 🧭 Crear rutas
-- **Circular** desde tu salida, o **de A a B** con puntos intermedios.
+- **Circular** desde tu salida, o **de A a B**. En las dos puedes poner puntos intermedios numerados, también dentro de una zona, y cambiar su orden o eliminarlos tocándolos en el mapa.
 - **Distancia y desnivel** a elegir, con la **tolerancia** que quieras (±15 % por defecto).
 - **Preferencias por tipo de vía** (asfalto, pista y sendero), por separado para la subida y para la bajada. Cada tipo puede ser ★ preferente, ✓ permitido o ✕ prohibido.
 - **Dificultad máxima de bajada** en la escala MTB, de S0 a S5.
@@ -41,7 +41,7 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 ### 🗺️ Ver y comparar
 - Las rutas se dibujan en el mapa con **flechas de sentido**, el **trazo según el tipo de vía** (continuo para asfalto, discontinuo para pista, punteado para sendero) y los **puertos en azul**.
 - La **tarjeta de cada ruta** muestra los km, el desnivel, el % de sendero y la dificultad máxima de sus senderos.
-- **Comparar rutas**: las 10 en una lista con su perfil, que puedes ordenar por km, desnivel, sendero o tiempo.
+- **Lista de rutas**: al crearlas salen todas en una lista con sus km, desnivel, tiempo, perfil y cuánto asfalto, pista y sendero tiene cada una. Se ordena por cualquiera de esos datos. Toca una para verla en el mapa y pulsa Atrás para volver a la lista.
 
 ### 📈 Perfil y puertos
 - **Gráfica de altitud** por la que deslizas el dedo: el punto se mueve por el mapa y te dice el km, la altitud, la pendiente y la dificultad del sendero.
@@ -51,6 +51,7 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 ### ⏱️ Más información de cada ruta
 - **Tiempo estimado** según el tipo de vía y la subida, con **tu ritmo** ajustable.
 - **Hora de llegada y puesta de sol**: te avisa si vas a acabar de noche.
+- **Previsión del tiempo y viento**: desliza el dedo por el perfil y verás la temperatura, la lluvia y el viento (en contra, a favor o de lado) de cada punto, a la hora a la que vas a pasar. Hasta 7 días. Es una previsión: en montaña, tómala como orientación.
 - **Fuentes de agua potable** cerca de la ruta.
 - **Reparto por tipo de vía**: asfalto, pista y sendero, en km y en %.
 
@@ -68,7 +69,7 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 
 ### 🌍 Mapas y datos
 - **Provincias descargables**: las 48 de la península y Baleares. Cada una ocupa entre 11 y 67 MB.
-- **Rutas sin conexión**: el cálculo se hace en el móvil. Solo necesitas internet para el mapa de fondo y para descargar provincias.
+- **Rutas sin conexión**: el cálculo se hace en el móvil. Solo necesitas internet para el mapa de fondo, la búsqueda, la previsión del tiempo y para descargar provincias o versiones nuevas.
 - **Avisos de versión nueva**: al abrir la app te avisa si hay otra versión, con sus novedades, y la instala con un toque (Android pide confirmarlo). También en Ajustes › Buscar versión nueva.
 - **Vertical u horizontal**: en horizontal (móvil o tablet) el mapa queda a la izquierda y Crear ruta o el perfil a la derecha.
 - **Cuatro mapas de fondo** (OpenStreetMap, OpenTopoMap, CyclOSM y **satélite** con las fotos aéreas del PNOA, solo en España), **sombreado de relieve** y **resaltado de la dificultad MTB** de los senderos sobre el mapa.
@@ -92,6 +93,7 @@ Las rutas salen de datos abiertos, que pueden tener errores. Muchos senderos no 
 - Altitudes: Copernicus DEM GLO-30. © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado bajo COPERNICUS por la Unión Europea y la ESA.
 - Mapas de fondo: OpenStreetMap, OpenTopoMap (CC-BY-SA), CyclOSM y satélite PNOA y Sentinel-2 (CC BY 4.0 scne.es, Instituto Geográfico Nacional). Relieve: Mapzen Terrain Tiles.
 - Búsqueda: Nominatim, © colaboradores de OpenStreetMap.
+- Previsión del tiempo: [Open-Meteo.com](https://open-meteo.com/), CC BY 4.0. Al abrir el perfil de una ruta se le envían unos pocos puntos aproximados (a unos 2 km) de esa ruta, sin ningún dato tuyo. Se puede apagar en Ajustes › Servidores.
 
 ## Copyright
 

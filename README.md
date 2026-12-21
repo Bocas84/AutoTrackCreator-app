@@ -91,7 +91,7 @@ Para actualizar, instala la versión nueva encima: no pierdes tus rutas. Todas l
 2. Pulsa **Compartir › Añadir a pantalla de inicio**: queda como una app más, a pantalla completa.
 3. Pulsa la región, arriba, y descarga tu provincia. Se guarda en el iPhone.
 
-Es una versión web con lo principal: crear rutas circulares y A→B, lista, perfil con puertos y senderos, fuentes de agua y GPX. Todavía no tiene rutas guardadas, tramos marcados, zonas, puntos intermedios, valoraciones ni previsión del tiempo. Las rutas se calculan en el propio iPhone (unos 10 s).
+Es una versión web con las mismas funciones que la app Android: rutas circulares y A→B, tramos marcados, zonas, puntos intermedios, invertir y retocar, valoraciones, senderos propios, Mis rutas, importar GPX, sitios guardados, perfil con puertos, senderos y previsión del tiempo, y GPX. La copia de seguridad es la misma: sirve para pasar las rutas de Android al iPhone. Las rutas se calculan en el propio iPhone (unos 10 s).
 
 ## Importante
 

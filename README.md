@@ -14,6 +14,8 @@ Dile a la app cuántos kilómetros y cuánto desnivel quieres, por dónde prefie
   <a href="https://github.com/Bocas84/AutoTrackCreator-app/releases/latest/download/AutoTrackCreator.apk"><b>⬇️ Descargar AutoTrackCreator para Android</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Bocas84/AutoTrackCreator-app/releases/latest/download/AutoTrackCreator.pdf">📄 Presentación en PDF</a>
+  <br>
+  <a href="https://bocas84.github.io/autotrackcreator-web/"><b>🍏 Versión para iPhone (en pruebas)</b></a>
 </p>
 
 Gratis · Android 8 o posterior · 48 provincias de España · Rutas calculadas en el móvil, sin conexión
@@ -82,6 +84,14 @@ La mayoría de los planificadores buscan el camino más corto entre dos puntos. 
 3. Abre la app, pulsa **Regiones** y descarga tu provincia.
 
 Para actualizar, instala la versión nueva encima: no pierdes tus rutas. Todas las versiones están en [Versiones](https://github.com/Bocas84/AutoTrackCreator-app/releases).
+
+### iPhone (en pruebas)
+
+1. Abre [bocas84.github.io/autotrackcreator-web](https://bocas84.github.io/autotrackcreator-web/) en **Safari** (iOS 18.2 o posterior).
+2. Pulsa **Compartir › Añadir a pantalla de inicio**: queda como una app más, a pantalla completa.
+3. Pulsa la región, arriba, y descarga tu provincia. Se guarda en el iPhone.
+
+Es una versión web con lo principal: crear rutas circulares y A→B, lista, perfil con puertos y senderos, fuentes de agua y GPX. Todavía no tiene rutas guardadas, tramos marcados, zonas, puntos intermedios, valoraciones ni previsión del tiempo. Las rutas se calculan en el propio iPhone (unos 10 s).
 
 ## Importante
 
